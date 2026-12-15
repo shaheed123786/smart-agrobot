@@ -1,0 +1,20 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+env/
+
+# Model weights & large datasets (track via Git LFS or host separately if needed)
+*.pt
+*.onnx
+*.engine
+datasets/
+runs/
+
+# OS & editor files
+.DS_Store
+Thumbs.db
+*.swp
+.vscode/
