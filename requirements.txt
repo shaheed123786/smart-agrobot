@@ -1,0 +1,5 @@
+# Install on Raspberry Pi OS:
+#   sudo apt install -y python3-picamera2 python3-opencv
+#   pip install ultralytics
+ultralytics>=8.3.0
+opencv-python>=4.8.0
